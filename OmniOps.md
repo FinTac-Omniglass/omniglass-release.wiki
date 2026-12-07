@@ -36,8 +36,12 @@ Every place in **Stanton, Pyro and Nyx** from the game files, on a 3D globe of i
 Pick where you are to list every location in that system **by distance**, with the **quantum time for your active ship**. Filter by what you need (refuel, repair, shops and so on).
 
 ## Reputation
-Every reputation ladder in the game data, with your current rank. Hauling ladders are listed first.
+Every reputation ladder in the game data, with your rank on each. **One row per faction**: its job ladder (Hauling, Bounty Hunting, Security…) beside its **Standing**.
 
-- Pick a rank to set it. Signed in, it syncs with OmniGlass OS **both ways**.
+- **Groups:** Hauling, Bounty Hunting, Security, then the other job types, and factions with only a Standing last. Each heading shows how many of its ladders you have set.
+- **Mine / All:** Mine shows only factions where you have set a rank. It opens on Mine once you have set one.
+- **Summary** at the top: ranks set, your highest rank, and the smallest step to a next rank.
+- **Set a rank:** click the rank (or *Set rank*) in a row. The side panel opens with that ladder's rank list. Signed in, it syncs with OmniGlass OS **both ways**.
+- **Side panel:** both ladders of the faction, the points between your rank and the next one, every rank with its points, and which ranks contracts ask for. Hauling ladders link to **Hauling › TacBoard**; Wikelo links to **Plan › Wikelo barter**.
+- "Points to the next rank" is the gap between the two ranks in the game data. The game log doesn't give your own points.
 - The app can also read your rank from a screenshot of the in-game **Reputation** screen. See [Screenshot Reader](Screenshot-Reader).
-- Filter for ladders whose ranks unlock blueprints.

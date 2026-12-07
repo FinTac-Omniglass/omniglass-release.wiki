@@ -10,6 +10,9 @@ Everything happens in **[GitHub Discussions](https://github.com/FinTac-Omniglass
 | ❓ [Q&A with the Dev](https://github.com/FinTac-Omniglass/omniglass-release/discussions/10) | Questions |
 | 🗳️ [Polls](https://github.com/FinTac-Omniglass/omniglass-release/discussions/12) | Help decide what comes next |
 
+## From the site
+On **omniglass.org › Help › Guide**, **Still stuck?** has **Report a bug** and **Suggest an idea**. Each copies a short template (website version, browser, and the app version when it's linked) and opens the right thread; paste it as a reply and fill it in. Nothing else about you is added. **E-mail support** writes to support@omniglass.org.
+
 ## A good bug report
 - **Where:** the site (which page and tab) or the app (which tab), and the version (app: Settings › About).
 - **What you did, what you expected and what happened.**

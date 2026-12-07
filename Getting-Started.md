@@ -38,4 +38,8 @@ You can use **[omniglass.org](https://omniglass.org)** on its own, in any browse
 
 > **Tip:** press **Ctrl+K** anywhere on the site to search items, ships, blueprints and the Omni-Wiki.
 
+> **Tip:** the theme button in the top bar picks the colours (Royal Bureau or a ship maker) and the **sky** behind the site.
+
+> **Stuck?** **Help › Guide** on the site has this whole wiki, with search. **Still stuck?** at the bottom opens a bug report or an idea for you.
+
 > **Tip:** pin the sections you use most. Hover a section in the menu (or use the pin beside the area pills) and it goes to **Favorites** at the top. Fold the groups you don't use.

@@ -39,9 +39,13 @@ The window and the in-game HUD now look like the website: see-through panels, ro
 - **Phones:** a new top bar (menu, title, pin, search), a menu with the folding groups and Favorites, and one row of area pills that sticks under the top bar. Screens that were wider than the phone now fit.
 - **New addresses:** `#omniops`, `#item-finder`, `#salvaging` and `#log-bridge`. The old ones still work. An area opens straight from its address (`#hauling/gridmaster`).
 - The **active ship** is set in **Hangar** only. The ship card at the foot of the rail shows it.
-- **Help** has a **What's new** panel for the website.
+- **Sky:** pick the starfield behind the site in the theme menu: one of four, or **Auto** (a different sky for each section). It syncs with your display preferences.
+- **Help › Guide** is this wiki, on the site: contents, search across every page, and links between pages that stay on the site. Under it, **Still stuck?** opens a bug report or idea thread with a short template copied (website version, browser, and the app version when it's linked), or e-mails support.
+- **Help › What's new:** the website's changes, the desktop app's release notes, a **Roadmap** (Now, Next, Later and Shipped, no dates) and the newest threads **From Discussions**.
+- Fixed: on desktop, the phone menu's Theme, Calculator, Stars and Refresh buttons showed under Sign in.
 
 #### OmniOps
+- **Reputation:** one row per faction (job ladder beside Standing), grouped by type, a **Mine / All** switch, a summary of your ranks, and ranks set in the side panel with the points to the next rank. See [OmniOps](OmniOps#reputation).
 - **Lifetime board:** three groups. **Time played** (with a line of hours per week), **Combat** (kills and deaths per week, ships lost by cause) and **Missions** (completed and failed per week, success meter).
 - **Kill board** is now a chart: an NPC / player ring with your total, picture cards for your top four ships, bars for the next six, and the full list in a fold.
 - **Contract outcomes** is now a chart: a ring of done, failed, abandoned and "no end in the log" across every contract, with done % of those that ended, then one bar per contract type.
