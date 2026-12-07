@@ -28,7 +28,7 @@ Everything is sent by default. Switch off what you do not want in the app under 
 ## Profile sync on the website
 Signed in, everything the site keeps in a browser syncs to your profile: fleet, loadouts, wishlists, timers, Flagship, Economy Ledger, inventory, contracts, trade routes, builds, crafting goals and checklist. **The newest change wins.**
 
-Some things are **not synced, on purpose**, because they hold other players' names: crew roles, the friends you fly with, who flies which ship and the squad.
+Some things are **not synced, on purpose**, because they hold other players' names: crew roles, your Org roster, who flies which ship and the squad.
 
 ## Moving browsers without signing in
 **Log & Bridge › Browser vault** exports everything this browser keeps into one JSON file, and imports it elsewhere. The desktop pairing token is never included.

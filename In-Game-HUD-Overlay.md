@@ -13,7 +13,7 @@ The keys are listed in the app under **Settings › HUD overlay › HUD layout &
 | **F8** | Search without leaving the game |
 
 ## Cards
-Place the cards you want where you want them.
+Place the cards you want where you want them. Since 1.6.0 they use the same navy glass and plain sentence case as the app.
 
 | Card | What it shows |
 |---|---|

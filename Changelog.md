@@ -2,6 +2,88 @@
 
 Newest first. Releases of the app are also on the [releases page](https://github.com/FinTac-Omniglass/omniglass-release/releases).
 
+## December 4–7, 2026
+
+**OmniGlass OS 1.5.3 and 1.6.0**, and the **omniglass.org 2.0** look.
+Game data is for **Star Citizen Alpha 4.10.3 LIVE**.
+
+
+### OmniGlass OS (desktop app)
+
+#### 1.6.0: the omniglass.org look
+The window and the in-game HUD now look like the website: see-through panels, rounded corners, plain sentence case and fewer bright colours.
+
+- **Themes:** the same ten as omniglass.org. **Royal Bureau** (navy and gold) is the new default, plus the nine ship makers. Bureau amber, Polar ice, Reactor phosphor and Night ops red are retired; if you used one, the app opens in Royal Bureau.
+- **Tags** are a coloured dot and a word (Can take, Locked, Owned, Illegal…) instead of boxed capitals.
+- **Events strip:** two labelled groups.
+  - **Today:** missions, contracts, blueprints, kills (PvE and PvP), ships lost and deaths.
+  - **All time:** hours played, sessions, average session and your first day, with a small line of hours per week.
+- **Reputation** no longer repeats "Standing" on every row. **Settings** shows each status line once.
+- **In-game HUD:** same look; where your cards sit and their sizes are unchanged.
+- Text uses Windows' Bahnschrift and Segoe UI.
+
+#### 1.5.3
+- **Contracts with several pickups:** a contract with one delivery and several pickups (the Senior Large Haul has three) now gives one leg per pickup. The total is split evenly in whole SCU (497 SCU over three pickups reads as 166, 166 and 165), so check the legs against the contract.
+- **Event list:** "Hide hangar noise" is now four switches: remove hangar elevator lines, fold them into one row, hide area changes, and hide ship pulls and spawns. Your old setting carries over.
+- **Reputation:** the hauling ladder is listed first in each faction.
+
+---
+
+### omniglass.org
+
+#### The 2.0 look
+- **Left rail:** the 12 sections in four groups (Command, Fleet & gear, Industry, System). Each group folds, and you can **pin** any section or area to a **Favorites** group at the top (up to 8). With *Sync display preferences too* on, pins follow you.
+- **Top bar:** the section's areas as pills, the patch stamp, QT Search, the clock and the theme picker.
+- **Themes:** Royal Bureau is the default, plus the nine manufacturer themes, each with its maker's mark. Bureau amber, Polar ice, Reactor phosphor and Night ops red are retired.
+- **Cards and tables:** calm panels, sentence case everywhere, numbers right-aligned, details sliding in from the right on mid-size screens.
+- **Phones:** a new top bar (menu, title, pin, search), a menu with the folding groups and Favorites, and one row of area pills that sticks under the top bar. Screens that were wider than the phone now fit.
+- **New addresses:** `#omniops`, `#item-finder`, `#salvaging` and `#log-bridge`. The old ones still work. An area opens straight from its address (`#hauling/gridmaster`).
+- The **active ship** is set in **Hangar** only. The ship card at the foot of the rail shows it.
+- **Help** has a **What's new** panel for the website.
+
+#### OmniOps
+- **Lifetime board:** three groups. **Time played** (with a line of hours per week), **Combat** (kills and deaths per week, ships lost by cause) and **Missions** (completed and failed per week, success meter).
+- **Kill board** is now a chart: an NPC / player ring with your total, picture cards for your top four ships, bars for the next six, and the full list in a fold.
+- **Contract outcomes** is now a chart: a ring of done, failed, abandoned and "no end in the log" across every contract, with done % of those that ended, then one bar per contract type.
+- **Recent events** and the kill-by-kill combat list are gone from Overview. Live session and the desktop app show recent events, and Log & Bridge › Combat Logs keeps the full timeline.
+
+#### Hauling
+- **Contracts you can get** (TacBoard): the hauling contracts your rank unlocks, from the game files, best aUEC (or contracts) per hour first from where you start. Pick the cargo, pickup and drop-off, then **Add** it to the board.
+  - Pick a **hauling faction** and a **contract type** (Local, Planetary, Solar). Each faction uses your own rank with it.
+  - **Only this rank** keeps just the contracts that ask for the rank you chose.
+  - Only Covalex contracts are in the game data we read so far. Dead Saints, Ling Family Hauling and Red Wind Linehaul are listed as "no contracts in the game data yet".
+- The **run planner** now sits at the top of the right column, above Cargo grid & box sizes.
+- **Accepted contracts from screenshots** go onto the board by themselves, once, one leg per pickup (switch in *From your screenshots*).
+- **Find a mission:** ranks follow the kind and system you picked, grouped by faction.
+- **GridMaster:**
+  - Set how many boxes of each size you want (32, 16, 8, 4, 2, 1 SCU) and the plan places exactly those. *Split Cargo SCU for me* goes back to the automatic split, which now matches what the plan actually fits.
+  - Boxes that don't fit are named by size.
+  - "See it in GridMaster" from the run planner packs each drop-off in order and colours boxes by stop.
+- The TacBoard's stacker and manifest no longer scroll sideways, and screenshot rows wrap.
+
+#### Hangar
+- **My fleet** is one table:
+  - **Summary strip:** ships, cargo, pledge store (USD), in-game spending (aUEC) and the roles you cover. It replaces the Fleet cost ledger.
+  - **One row per ship.** Click a row to edit it in a side panel: status (**Stored**, **Active** or **Primary**), nickname, how you got it, cost or rental, who flies it, loadout and Remove.
+  - **Import** (file or pasted names) sits behind one button.
+- **Ship catalog:** a picture grid (three across on PC) with manufacturer, career and size filters, sorting by name, size or cargo, **+ Fleet** on every ship and an **In your fleet** mark.
+- **Friends you fly with** is now **Org roster**, in **Fleet Manager** above the org fleet wishlist. It is still kept in your browser only.
+- Real-money amounts read as **USD** ("840 USD"), never with a dollar sign.
+- **Flagship:** every carrier's hangars and pads take craft by measured size, with the limits CIG has stated (Polaris, Idris, 890 Jump, Carrack, Starlancer TAC, Liberator).
+
+#### Plan: Wikelo barter
+- **Every Wikelo contract** from the game files: what you get (with a picture), what he asks for and the rep it pays. Search and filter by kind.
+- **Standing card** at the top: type your Wikelo rep (kept in your browser) to see your standing, a meter to the next one, and the contracts that get you there in the fewest turn-ins. Every contract card shows its rep and how many turn-ins reach your next standing.
+- Contracts that give blueprints have **+ Blueprint wishlist** buttons.
+
+#### Smaller fixes
+- Plain words and sentence-case labels across the site; headings match the area names.
+- "Musashi Industrial and Starflight Concern" now shows in full everywhere.
+- File-picker buttons are no longer in capitals.
+- Faster loading: hidden panels wait until shown and 3D views sleep when off screen.
+
+---
+
 ## December 3–4, 2026
 
 **OmniGlass OS 1.5.2** and a big round of **omniglass.org** updates.

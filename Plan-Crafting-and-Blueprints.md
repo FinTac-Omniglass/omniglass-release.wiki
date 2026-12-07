@@ -27,4 +27,20 @@ The chance is the chance, in the game data, that finishing that contract gives t
 With the desktop app linked, blueprints you receive are marked as **owned** automatically. Owned blueprints are only ever added, never removed.
 
 ## Wikelo barter
-Wikelo trades rare gear and ships for items you bring him. Here: his reputation ladder and the contracts in the game data that give blueprints. Full barter recipes are coming.
+Wikelo trades rare gear and ships for items you bring him.
+
+### Your standing
+Type your **Wikelo rep** (from mobiGlas › Reputation; it stays in your browser) to see:
+- your standing and a meter to the next one (**New Customer** from 0, **Very Good Customer** from 340, **Very Best Customer** from 999);
+- the rep still needed;
+- the contracts that get you there in the **fewest turn-ins**.
+
+The counts assume you can turn a contract in again. The game files don't say which trades are one-time.
+
+### His contracts
+Every Wikelo contract from the game files: what you get (with a picture), what he asks for and the rep it pays. Search, or filter by kind (ships and vehicles, gear and weapons, favors).
+- Each card shows **+N rep** and how many turn-ins reach your next standing. A contract with no rep in the game files says so.
+- His trade lists open once you finish his intro contract (*Wikelo Arrive to System*). Keep your CrimeStat at 2 or below to see them.
+
+### Contracts that give blueprints
+The Wikelo contracts the blueprint data lists, with each blueprint they give. **+ Blueprint wishlist** adds one (signed in), and a contract with several has an add-all button. The desktop app watches your wishlist.

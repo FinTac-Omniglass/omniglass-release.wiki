@@ -12,13 +12,13 @@ Only your **Discord id and display name** (the *identify* scope), kept in a sign
 
 ## What is stored on omniglass.org
 When you are signed in, or your app is linked:
-- your synced site data (fleet, loadouts, wishlists, timers, ledger and the rest);
+- your synced site data (fleet, loadouts, wishlists, timers, ledger and the rest), and your display preferences (theme, menu layout and favorites, GridMaster view) only if you tick **Sync display preferences too**;
 - game events your app sends (blueprints, contracts, missions, awarded aUEC, hours played and, unless you switch it off, combat);
 - screenshot readings, if the reader is on;
 - your memberships in live org fleets, with the RSI handle you typed for each.
 
 ## What stays in your browser only
-Crew roles, the friends you fly with, who flies which ship and the squad, because they hold other players' names.
+Crew roles, your Org roster, who flies which ship and the squad, because they hold other players' names. Your Wikelo rep, which you type in on Plan › Wikelo barter, also stays in your browser.
 
 ## Live org fleets
 Other members see **only each shared ship's model and nickname**, under the RSI handle you typed. Your Discord account is never shown to them.

@@ -13,7 +13,7 @@ You can use **[omniglass.org](https://omniglass.org)** on its own, in any browse
 ## 2. Set up your fleet
 1. Open **Hangar › Hangar Command**.
 2. Add your ships: search and add, paste a list of names, or **import a .json or .csv file** from a hangar tool. See **[Hangar and Fleet](Hangar-and-Fleet)**.
-3. Tick **Active** on the ships you use and choose a **Primary** ship. Its cargo and quantum figures feed Hauling, Mining and the top bar.
+3. Click a ship to open it, and set it to **Active** or **Primary**. The primary ship's cargo and quantum figures feed Hauling, Mining and the ship card at the foot of the menu.
 
 ## 3. (Optional) Install the desktop app
 1. Download **OmniGlass OS** from the **[latest release](https://github.com/FinTac-Omniglass/omniglass-release/releases/latest)** (Windows 10/11, 64-bit).
@@ -37,3 +37,5 @@ You can use **[omniglass.org](https://omniglass.org)** on its own, in any browse
 | Find a place on a planet | [OmniOps](OmniOps#recon-map) |
 
 > **Tip:** press **Ctrl+K** anywhere on the site to search items, ships, blueprints and the Omni-Wiki.
+
+> **Tip:** pin the sections you use most. Hover a section in the menu (or use the pin beside the area pills) and it goes to **Favorites** at the top. Fold the groups you don't use.

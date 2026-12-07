@@ -25,12 +25,12 @@ The website [omniglass.org](https://omniglass.org) and the Windows desktop app *
 ## Guides by area
 
 ### Command
-- **[OmniOps](OmniOps)**: your live session, Recon Map, Nearest to me, Reputation and the Flagship card
-- **[Hauling and TacBoard](Hauling-and-TacBoard)**: find missions, stack contracts, the run planner, trade routes and GridMaster
+- **[OmniOps](OmniOps)**: lifetime stats, kill board and contract charts, your live session, Recon Map, Nearest to me and Reputation
+- **[Hauling and TacBoard](Hauling-and-TacBoard)**: find missions, contracts you can get by faction, stack contracts, the run planner, trade routes and GridMaster
 - **[Screenshot Reader](Screenshot-Reader)**: wallet, contracts, whole contract lists and reputation ranks from your own screenshots
 
 ### Fleet and gear
-- **[Hangar and Fleet](Hangar-and-Fleet)**: your fleet, file imports, Fleet Manager, live org fleets and fleet codes
+- **[Hangar and Fleet](Hangar-and-Fleet)**: your fleet table, the ship catalog, Fleet Manager, the Org roster, live org fleets and fleet codes
 - **[Avionics Lab and Loadouts](Avionics-Lab-and-Loadouts)**: build a ship, compare, shop the parts, save and share
 - **[Flagship and Fit Check](Flagship-and-Fit-Check)**: carriers' real rooms, bays and pads, and what fits where
 - **[Item Finder and Shopping List](Item-Finder-and-Shopping-List)**: every item, every shop, your Supply Run
@@ -38,7 +38,7 @@ The website [omniglass.org](https://omniglass.org) and the Windows desktop app *
 
 ### Industry and crafting
 - **[Mining and Salvage](Mining-and-Salvage)**: refinery yields, rock breaker, minerals, timers and salvage prices
-- **[Plan: Crafting and Blueprints](Plan-Crafting-and-Blueprints)**: active targets, the Fabricator, the blueprint catalog and Wikelo
+- **[Plan: Crafting and Blueprints](Plan-Crafting-and-Blueprints)**: active targets, the Fabricator, the blueprint catalog, and Wikelo's contracts and your standing with him
 
 ### Desktop app
 - **[In-Game HUD Overlay](In-Game-HUD-Overlay)**: the F5–F8 keys and every overlay card

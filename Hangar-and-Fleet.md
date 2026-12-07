@@ -8,15 +8,32 @@ The **Hangar** hub has six tabs: **Hangar Command**, **Fleet Manager**, **Ship L
 
 ### My fleet
 The ships and vehicles you have, and how you got each one (pledge, aUEC, rental and so on).
-- Tick **Active** on every ship in use. The **Primary** ship's cargo and quantum figures feed Hauling, Mining and the top bar.
-- Signed in, your fleet follows you to every device. **Who flies each ship stays in this browser**, because it holds friends' names.
+
+**Summary strip:** ships, cargo of the ships you can fly, Pledge store (USD), In-game spending (aUEC, with rentals and REC) and the roles your fleet covers. Only the costs you type in count; nothing is read from your RSI account.
+
+**The table:** one row per ship, with its picture, maker, SCU, roles, how you got it, cost, who flies it and its status. A ship with no source shows **Set how you got it**. On a phone a row shows the picture, the ship (with SCU and source) and the status.
+
+**Click a row** to open it in a side panel:
+| Field | What it does |
+|---|---|
+| **Status** | **Stored**, **Active** or **Primary**. Active ships count in Fleet Manager. The **Primary** ship's cargo and quantum figures feed Hauling, Mining and the ship card at the foot of the menu. Make another ship primary before setting the primary one to Stored |
+| **Nickname** | Your name for it |
+| **How you got it** | Pledge Store, CCU, dealership, rental, Wikelo, loaner and so on, with the cost or rental days for that kind |
+| **Flown by** | You, or someone from your [Org roster](#org-roster) |
+| **Loadout** | Stock or your saved loadout, with a link to the Avionics Lab |
+| **Remove** | Takes it out of your fleet |
+
+Press **Escape** or **×** to close the panel.
+
+Signed in, your fleet follows you to every device. **Who flies each ship stays in this browser**, because it holds other players' names.
 
 ### Adding ships
 | Way | How |
 |---|---|
 | **Search** | Type a ship name and add it |
-| **Paste names** | One per line. A pledge list works; anything after a dash or comma is ignored |
-| **Import a file** | A `.json` or `.csv` export from HangarXPLOR, FleetYards, another hangar tool, or a spreadsheet with a *name*, *model* or *ship* column |
+| **Ship catalog** | **+ Fleet** on any ship |
+| **Paste names** | Under **Import**: one per line. A pledge list works; anything after a dash or comma is ignored |
+| **Import a file** | Under **Import**: A `.json` or `.csv` export from HangarXPLOR, FleetYards, another hangar tool, or a spreadsheet with a *name*, *model* or *ship* column |
 
 About file imports:
 - You see what was found **before** anything is added.
@@ -28,17 +45,17 @@ About file imports:
 Ships still in concept (**Merchantman**, **Pioneer**, **Odin** and more) can be added to your fleet. They are marked as concept and have no stats or loadout.
 
 ### Ship catalog
-Ships and ground vehicles with their stats and where to buy them in game. Open a row for the details.
-
-### Fleet cost ledger
-What you typed in for each ship, added up by currency: **aUEC** and **REC** (in-game) and **USD** (real money on the RSI Pledge Store). Nothing is read from your RSI account.
-
-### Friends you fly with
-The people you play with and their rank in your org, as shown on the RSI website. Pick them as a ship's pilot or as a captain in Fleet Manager. **Names stay in this browser**: never sent to OmniGlass and never put in a fleet code.
+Ships and ground vehicles as a picture grid (three across on PC), with their stats and where to buy them in game.
+- **Filters:** search, ships or ground vehicles, **manufacturer**, career and size (1 to 5, and 6+ for capital ships). Sort by name, size or cargo.
+- **+ Fleet** adds a ship to My fleet. Ships you have show **In your fleet**.
+- Open a ship for its details in a side panel: compare up to three ships, set it as your active ship, stats and where to buy it.
 
 ---
 
 ## Fleet Manager
+
+### Org roster
+The people in your org you fly with, and their rank as shown on the RSI website. Pick them as a ship's pilot in My fleet or as a captain in Role assignment. **Names stay in this browser**: never sent to OmniGlass and never put in a fleet code.
 
 ### Live org fleet
 One shared fleet for your org that **updates on its own**.
@@ -57,7 +74,7 @@ One shared fleet for your org that **updates on its own**.
 **Limits:** you can be in **5 orgs** and own **3**. An org holds up to **100 members**. The owner can remove members and delete the org. **Delete my data** removes your memberships and the orgs you own.
 
 ### Fleet summary
-Active and standby ships, active and total cargo SCU, and active crew. *Active* is every ship ticked Active plus the primary; *Active crew* adds the crew on roles marked Active.
+Active and standby ships, active and total cargo SCU, and active crew. *Active* is every ship set to Active, plus the primary; *Active crew* adds the crew on roles marked Active.
 
 ### Role assignment
 Give each role (for example *Hauler*, *Escort*, *Light Mining*) a ship, a captain and crew, and track its status.

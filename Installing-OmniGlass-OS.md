@@ -14,7 +14,7 @@
 Every installer is listed with its **SHA-256** checksum in `SHA256SUMS.txt` on the same release. In PowerShell:
 
 ```powershell
-Get-FileHash .\OmniGlass-OS-1.5.2-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\OmniGlass-OS-1.6.0-x64-setup.exe -Algorithm SHA256
 ```
 
 The result must match the line for that file in `SHA256SUMS.txt`.

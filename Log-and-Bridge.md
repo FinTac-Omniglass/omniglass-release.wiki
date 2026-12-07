@@ -28,7 +28,13 @@ The game log records when you finish a contract **but not what it paid**. So eac
 Turn off **Count estimated contract rewards** to leave estimates out. **Edit rewards** sets your own value per kind of contract.
 
 ## Combat logs
-Every ship kill, loss and time you went down that your linked app read from `Game.log`: **Timeline**, **Kill board** and **Combat income you logged**. On-foot kills are not written to the game log, so they cannot appear.
+Every ship kill, loss and time you went down that your linked app read from `Game.log`:
+- **Combat** board: kills, deaths and K/D, with kills and deaths per week.
+- **Timeline:** each kill, loss and down, newest first.
+- **Kill board:** the same chart as OmniOps (NPC / player ring, your top ships, the rest in a fold).
+- **Combat income you logged.**
+
+On-foot kills are not written to the game log, so they cannot appear.
 
 ## Desktop Bridge
 - **Link OmniGlass OS:** see [Linking the App and Site](Linking-the-App-and-Site).
