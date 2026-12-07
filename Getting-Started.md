@@ -21,7 +21,7 @@ You can use **[omniglass.org](https://omniglass.org)** on its own, in any browse
 3. Details, checksums and Windows warnings: **[Installing OmniGlass OS](Installing-OmniGlass-OS)**.
 
 ## 4. (Optional) Link the app to your profile
-1. In the app, click the **status pill** at the top right and copy the **pairing code**.
+1. In the app, open **Settings › Profile & sync** and copy the **pairing code** (in 1.6.0 and earlier it is under the status pill at the top right).
 2. On the site, signed in, open **Log & Bridge › Desktop Bridge** and enter the code.
 3. That one code connects the page to the app and links the app to your profile. See **[Linking the App and Site](Linking-the-App-and-Site)**.
 
@@ -38,7 +38,7 @@ You can use **[omniglass.org](https://omniglass.org)** on its own, in any browse
 
 > **Tip:** press **Ctrl+K** anywhere on the site to search items, ships, blueprints and the Omni-Wiki.
 
-> **Tip:** the theme button in the top bar picks the colours (Royal Bureau or a ship maker) and the **sky** behind the site.
+> **Tip:** click your name at the foot of the menu for your account panel: theme (Royal Bureau or a ship maker), the **sky** behind the site, the star field, profile sync and your orgs.
 
 > **Stuck?** **Help › Guide** on the site has this whole wiki, with search. **Still stuck?** at the bottom opens a bug report or an idea for you.
 

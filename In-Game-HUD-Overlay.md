@@ -8,7 +8,7 @@ The keys are listed in the app under **Settings › HUD overlay › HUD layout &
 | Key | What it does |
 |---|---|
 | **F5** | Brings the OmniGlass window up |
-| **F6** | Turns the overlay on or off (also **In-game HUD** in the top bar) |
+| **F6** | Turns the overlay on or off (also **In-game HUD** in the title bar) |
 | **F7** | Move and resize the cards. One saved layout for flying, one for on foot |
 | **F8** | Search without leaving the game |
 

@@ -8,6 +8,7 @@ Built from the events your linked app reads in `Game.log`:
 | Card | What it shows |
 |---|---|
 | **Lifetime board** | **Time played** (hours, sessions and a line of hours per week), **Combat** (kills, deaths, K/D, ships lost by cause, per-week bars) and **Missions** (completed, failed, success meter, per-week bars) |
+| **Economy** | Your wallet balance over time (a line through your wallet checks) and money in and out per day for 14, 30 or 90 days, with balance, income, spent and net. Same numbers as [Log and Bridge › Economy Ledger](Log-and-Bridge); spending you don't log shows on the day of a wallet check |
 | **Kill board** | A ring of ships you destroyed, NPC against player, with the total; picture cards for your top four ships; bars for the next six; the full list in a fold. Nobody is named |
 | **Contract outcomes** | A ring of every contract: done, failed, abandoned and taken with no end in the log, with the done % of those that ended. Then one bar per contract type. A type you fail often is flagged, because it may be bugged on the patch |
 | **Live session** | The current session, with hours played |

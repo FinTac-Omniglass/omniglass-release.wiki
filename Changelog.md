@@ -4,11 +4,18 @@ Newest first. Releases of the app are also on the [releases page](https://github
 
 ## December 4–7, 2026
 
-**OmniGlass OS 1.5.3 and 1.6.0**, and the **omniglass.org 2.0** look.
+**OmniGlass OS 1.5.3, 1.6.0 and 1.7.0**, and the **omniglass.org 2.0** look (WebOS v2.1).
 Game data is for **Star Citizen Alpha 4.10.3 LIVE**.
 
 
 ### OmniGlass OS (desktop app)
+
+#### 1.7.0: a quieter title bar
+- The title bar keeps only the view switch (In-game HUD, Local engine, OmniOps web) and the window buttons.
+- The **theme** picker is in **Settings › Profile & sync › Display**.
+- The **sync status pill** and its drop-down are gone. The Game.log status, pairing code (Copy and New code), game data status and Open the web companion are at the top of **Settings › Profile & sync › Link with omniglass.org**.
+- The **shard pill** is gone. The shard stays on the Events tab, where you can note it and mark it as bad.
+- **Show my code** (on a PC that isn't linked yet) opens Settings › Profile & sync with the pairing code.
 
 #### 1.6.0: the omniglass.org look
 The window and the in-game HUD now look like the website: see-through panels, rounded corners, plain sentence case and fewer bright colours.
@@ -33,18 +40,23 @@ The window and the in-game HUD now look like the website: see-through panels, ro
 
 #### The 2.0 look
 - **Left rail:** the 12 sections in four groups (Command, Fleet & gear, Industry, System). Each group folds, and you can **pin** any section or area to a **Favorites** group at the top (up to 8). With *Sync display preferences too* on, pins follow you.
-- **Top bar:** the section's areas as pills, the patch stamp, QT Search, the clock and the theme picker.
+- **Top bar:** the section's areas as pills, the patch stamp, QT Search and the clock.
 - **Themes:** Royal Bureau is the default, plus the nine manufacturer themes, each with its maker's mark. Bureau amber, Polar ice, Reactor phosphor and Night ops red are retired.
 - **Cards and tables:** calm panels, sentence case everywhere, numbers right-aligned, details sliding in from the right on mid-size screens.
 - **Phones:** a new top bar (menu, title, pin, search), a menu with the folding groups and Favorites, and one row of area pills that sticks under the top bar. Screens that were wider than the phone now fit.
 - **New addresses:** `#omniops`, `#item-finder`, `#salvaging` and `#log-bridge`. The old ones still work. An area opens straight from its address (`#hauling/gridmaster`).
-- The **active ship** is set in **Hangar** only. The ship card at the foot of the rail shows it.
-- **Sky:** pick the starfield behind the site in the theme menu: one of four, or **Auto** (a different sky for each section). It syncs with your display preferences.
+- The **primary ship** is set in **Hangar**, or from your account panel for the ship your org assigned you. The ship card at the foot of the menu shows it.
+- **Your account menu:** your Discord picture and name at the foot of the menu open an account panel on the left: **Display** (theme, sky and star field), **Orgs** (your rank and assigned ship), Profile sync, Bring your profile over, Browser vault, Your data and Sign out. Calculator and Refresh sit just above it.
+- **Sky:** one of four, or **Auto** (a different sky for each section), in the account panel's Display. It syncs with your display preferences.
 - **Help › Guide** is this wiki, on the site: contents, search across every page, and links between pages that stay on the site. Under it, **Still stuck?** opens a bug report or idea thread with a short template copied (website version, browser, and the app version when it's linked), or e-mails support.
 - **Help › What's new:** the website's changes, the desktop app's release notes, a **Roadmap** (Now, Next, Later and Shipped, no dates) and the newest threads **From Discussions**.
 - Fixed: on desktop, the phone menu's Theme, Calculator, Stars and Refresh buttons showed under Sign in.
 
+#### Search (SCOmniAI)
+- Fixed: every question failed with "the AI model name was not accepted". Questions are answered again.
+
 #### OmniOps
+- **Economy** on Overview: your wallet balance over time and money in and out per day (14, 30 or 90 days), from Economy Ledger.
 - **Reputation:** one row per faction (job ladder beside Standing), grouped by type, a **Mine / All** switch, a summary of your ranks, and ranks set in the side panel with the points to the next rank. See [OmniOps](OmniOps#reputation).
 - **Lifetime board:** three groups. **Time played** (with a line of hours per week), **Combat** (kills and deaths per week, ships lost by cause) and **Missions** (completed and failed per week, success meter).
 - **Kill board** is now a chart: an NPC / player ring with your total, picture cards for your top four ships, bars for the next six, and the full list in a fold.
@@ -72,6 +84,7 @@ The window and the in-game HUD now look like the website: see-through panels, ro
   - **Import** (file or pasted names) sits behind one button.
 - **Ship catalog:** a picture grid (three across on PC) with manufacturer, career and size filters, sorting by name, size or cargo, **+ Fleet** on every ship and an **In your fleet** mark.
 - **Friends you fly with** is now **Org roster**, in **Fleet Manager** above the org fleet wishlist. It is still kept in your browser only.
+- **Org ranks and assigned ships:** the org's owner gives each member a rank and assigns one of the ships they share (Fleet Manager › Members). See [Hangar and Fleet](Hangar-and-Fleet#live-org-fleet).
 - Real-money amounts read as **USD** ("840 USD"), never with a dollar sign.
 - **Flagship:** every carrier's hangars and pads take craft by measured size, with the limits CIG has stated (Polaris, Idris, 890 Jump, Carrack, Starlancer TAC, Liberator).
 

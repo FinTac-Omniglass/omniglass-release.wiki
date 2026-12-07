@@ -5,7 +5,7 @@
 ### The site and app will not link
 1. Sign in with Discord on the site first.
 2. Make sure OmniGlass OS is running (tray icon).
-3. Copy a **fresh** pairing code from the app's status pill and enter it in **Log & Bridge › Desktop Bridge**.
+3. Copy a **fresh** pairing code from the app (**Settings › Profile & sync**; in 1.6.0 and earlier, the status pill) and enter it in **Log & Bridge › Desktop Bridge**.
 4. If the browser asks to allow the site to reach devices on your PC, allow it.
 5. Still stuck? Use **Link with a profile code instead** (see [Linking the App and Site](Linking-the-App-and-Site#if-the-pairing-code-does-not-work)).
 
@@ -16,7 +16,7 @@ The installer is not code-signed yet. Choose **More info › Run anyway**, and c
 A small number of engines flag unsigned installers. Compare the file's SHA-256 with `SHA256SUMS.txt` on the release; if it matches, it is the published file. Signing is coming.
 
 ### No events show on the site
-- The app must be linked, and reading the right `Game.log` (check the Game.log status in the app's connection menu).
+- The app must be linked, and reading the right `Game.log` (check the Game.log status in the app under **Settings › Profile & sync**).
 - Events appear after the game writes them. Starting a session or accepting a contract is a quick test.
 
 ### Contract rewards show "priced in game"

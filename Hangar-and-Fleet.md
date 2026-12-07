@@ -71,6 +71,8 @@ One shared fleet for your org that **updates on its own**.
 
 **What is shared:** only each ship's **model and nickname**, under the RSI handle you type. Your Discord account and the rest of your profile are never shown. The view refreshes every minute while open.
 
+**Ranks and assigned ships:** under **Members**, the org's owner types a rank for each member (their own words) and assigns one of the ships that member shares, then presses **Save**. Every member sees the list. Your rank and assigned ship also show under **Orgs** in your account panel (click your name at the foot of the menu), where **Make it my primary** makes the assigned ship your primary ship.
+
 **Limits:** you can be in **5 orgs** and own **3**. An org holds up to **100 members**. The owner can remove members and delete the org. **Delete my data** removes your memberships and the orgs you own.
 
 ### Fleet summary

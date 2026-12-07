@@ -4,7 +4,7 @@ One pairing code connects the website to OmniGlass OS on your PC **and** links t
 
 ## Link
 1. On **[omniglass.org](https://omniglass.org)**, **sign in with Discord**.
-2. In **OmniGlass OS**, click the **status pill** at the top right and copy the **pairing code**.
+2. In **OmniGlass OS**, open **Settings › Profile & sync** and copy the **pairing code** (in 1.6.0 and earlier it is under the status pill at the top right).
 3. On the site, open **Log & Bridge › Desktop Bridge** and enter the code.
 4. Your browser may ask to allow the site to reach devices on your PC. Allow it: the page talks to the app at `127.0.0.1:47841`.
 
